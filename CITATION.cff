@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the publication below."
+title: "LungVision AI: Offline, explainable deep learning for chest radiograph classification"
+type: software
+authors:
+  - given-names: "Solomon Salaton"
+    family-names: "Saiyuah"
+    orcid: "https://orcid.org/0009-0009-7267-4796"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24966944"
+    description: "Research publication"
+keywords:
+  - chest radiograph
+  - pneumonia
+  - ResNet50
+  - Grad-CAM
+  - research prototype
